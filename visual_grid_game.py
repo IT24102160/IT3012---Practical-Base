@@ -72,9 +72,9 @@ class VisualGridHuntGame:
             "wall_ahead": wall_ahead,
             "food_here": food_here,
             "smells_toxin": smells_toxin,
-            
+           
             # --- LAB 03 NEW KEYS ---
-            "agent_pos": tuple(self.agent_pos), 
+            "agent_pos": tuple(self.agent_pos),
             "grid_size": (self.width, self.height),
             "walls": list(self.walls),
             "all_food": list(self.food_positions)
@@ -151,7 +151,7 @@ class GridGameGUI:
         self.root.title("IT3012 - Search Agents (Lab 03)")
 
         self.env = VisualGridHuntGame(
-            width=width, height=height, num_food=num_food, 
+            width=width, height=height, num_food=num_food,
             num_opponents=num_opponents, custom_walls=walls
         )
 
